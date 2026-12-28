@@ -6,6 +6,10 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 
 ## [Unreleased]
 
+### Fixed
+
+- A note under LOG-034 says that no rule sets how often a log operator signs a new checkpoint. The registry reference assembly uses a stand-in log that builds an unsigned checkpoint at each read, for tests only. Signing at regular times is to confirm in the next minor. No rule changes.
+
 ## [0.1.1] - 2026-11-14
 
 ### Fixed

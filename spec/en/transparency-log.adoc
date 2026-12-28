@@ -68,6 +68,16 @@ The log key MUST differ from every seal key, and MUST sign only the checkpoints 
 A log operator SHOULD use a new log key for each new shard.
 A leak of one key then touches one shard, and a reader can tell which key signed which year.
 
+[NOTE]
+====
+This note is informative.
+No rule sets how often a log operator signs a new checkpoint.
+A log can sign at regular times, or only when a reader asks for a checkpoint.
+The registry reference assembly uses a stand-in log that builds an unsigned checkpoint at each read.
+That stand-in serves tests only, since LOG-032 asks for a signed checkpoint.
+To confirm in the next minor: a log operator signs checkpoints at regular times.
+====
+
 == Shards, interface and mirrors
 
 [[LOG-035]]
@@ -124,4 +134,5 @@ The monitor of LOG-061 can then treat any entry that the issuer did not expect a
 |===
 |Version |Date |Change
 |0.1.0 |2026-11-11 |First version.
+|0.1.2 |Unreleased |A note under LOG-034 says that no rule sets how often a checkpoint is signed.
 |===
