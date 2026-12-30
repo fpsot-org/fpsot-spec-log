@@ -6,6 +6,12 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-30
+
+### Fixed
+
+- A note under LOG-034 says that no rule sets how often a log operator signs a new checkpoint. The registry reference assembly uses a stand-in log that builds an unsigned checkpoint at each read, for tests only. Signing at regular times is to confirm in the next minor. No rule changes.
+
 ## [0.1.1] - 2026-11-14
 
 ### Fixed
@@ -33,6 +39,7 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 - Comparison data with Canada and Québec rows.
 - How-to guide that seals and publishes a series of records.
 
-[Unreleased]: https://github.com/fpsot-org/fpsot-spec-log/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/fpsot-org/fpsot-spec-log/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/fpsot-org/fpsot-spec-log/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/fpsot-org/fpsot-spec-log/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/fpsot-org/fpsot-spec-log/releases/tag/v0.1.0

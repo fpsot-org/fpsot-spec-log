@@ -69,6 +69,16 @@ Elle DOIT signer seulement les points de contrôle de son journal.
 Un exploitant DEVRAIT employer une nouvelle clé de journal pour chaque nouvelle tranche.
 La fuite d’une clé touche alors une seule tranche, et un lecteur peut dire quelle clé a signé quelle année.
 
+[NOTE]
+====
+Cette note est informative.
+Aucune règle ne fixe la fréquence à laquelle un exploitant de journal signe un nouveau point de contrôle.
+Un journal peut signer à intervalles réguliers, ou seulement quand un lecteur demande un point de contrôle.
+Le journal de remplacement de l’assemblage de référence du registre produit à chaque lecture un point de contrôle non signé.
+Ce journal de remplacement sert seulement aux essais, car LOG-032 exige un point de contrôle signé.
+À confirmer dans la prochaine version mineure : un exploitant de journal signe les points de contrôle à intervalles réguliers.
+====
+
 == Tranches, interface et miroirs
 
 [[LOG-035]]
@@ -126,4 +136,5 @@ La vigie de LOG-061 peut alors traiter comme un incident toute entrée que l’�
 |===
 |Version |Date |Changement
 |0.1.0 |2026-11-11 |Première version.
+|0.1.2 |2026-12-30 |Une note sous LOG-034 précise qu’aucune règle ne fixe la fréquence de signature d’un point de contrôle.
 |===
