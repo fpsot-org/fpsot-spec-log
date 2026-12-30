@@ -136,5 +136,5 @@ La vigie de LOG-061 peut alors traiter comme un incident toute entrée que l’�
 |===
 |Version |Date |Changement
 |0.1.0 |2026-11-11 |Première version.
-|0.1.2 |Non publiée |Une note sous LOG-034 précise qu’aucune règle ne fixe la fréquence de signature d’un point de contrôle.
+|0.1.2 |2026-12-30 |Une note sous LOG-034 précise qu’aucune règle ne fixe la fréquence de signature d’un point de contrôle.
 |===
